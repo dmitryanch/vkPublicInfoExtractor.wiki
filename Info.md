@@ -1,24 +1,20 @@
-# General
-
-Simple python implementation of public info extractor from vk.com by user_id
+# General<pre><code></code></pre>
+Simple python 2.7 implementation of public info extractor from vk.com by user_id
 
 # Dependencies
+`pip install vk`
 
-pip install vk
-pip install gzip
-pip install json
-pip install json_lines
+`pip install gzip`
+
+`pip install json`
+
+`pip install json_lines`
 
 # Usage
+`extractor = vkExtractor() # creating instance of extractor`
 
-# creating instance of extractor
-extractor = vkExtractor()
+`data = extractor.extract_info(some_user_id) # info extracting`
 
-# assigning extracted data to variable
-data = extractor.extract_info(some_user_id)
+`extr.write_jl_gz('some_file_path.jl.gz', data) # saving data to compressed file`
 
-# saving data to compressed file 
-extr.write_jl_gz('some_file_path.jl.gz', data) 
-
-# or saving data to file as it is
-extr.write_jl('some_file_path.jl', data) 
+`extr.write_jl('some_file_path.jl', data) # or saving data to file as it is`
